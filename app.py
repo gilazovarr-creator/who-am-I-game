@@ -132,9 +132,17 @@ h1, h2, h3, p, label {
     color: black !important;
     opacity: 1;
 }
-</style>
-""", unsafe_allow_html=True)
+/* Окошко с подсказкой */
+div[data-testid="stAlert"] {
+    background-color: #ffffff !important;
+}
 
+div[data-testid="stAlert"] p,
+div[data-testid="stAlert"] span,
+div[data-testid="stAlert"] div {
+    color: #000000 !important;
+    -webkit-text-fill-color: #000000 !important;
+}
 # Заголовок
 st.title("⭐ WHO AM I?")
 st.subheader("Угадай знаменитость по подсказкам!")
