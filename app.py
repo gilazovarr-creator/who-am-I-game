@@ -103,13 +103,29 @@ st.markdown("""
     background: linear-gradient(135deg, #17132d, #302052);
     color: white;
 }
+
 h1, h2, h3, p, label {
     color: white !important;
 }
+
 .stButton button {
     border-radius: 12px;
     min-height: 45px;
     font-weight: bold;
+}
+
+/* Чёрный текст внутри полей */
+.stTextInput input,
+.stSelectbox div[data-baseweb="select"],
+.stTextArea textarea {
+    color: black !important;
+}
+
+/* Чёрный текст подсказок */
+.stTextInput input::placeholder,
+.stTextArea textarea::placeholder {
+    color: black !important;
+    opacity: 1;
 }
 </style>
 """, unsafe_allow_html=True)
