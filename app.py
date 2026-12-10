@@ -109,9 +109,14 @@ h1, h2, h3, p, label {
 }
 
 .stButton button {
+    color: black !important;
     border-radius: 12px;
     min-height: 45px;
     font-weight: bold;
+}
+
+.stButton button p {
+    color: black !important;
 }
 
 /* Чёрный текст внутри полей */
