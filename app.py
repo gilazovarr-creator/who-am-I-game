@@ -143,6 +143,8 @@ div[data-testid="stAlert"] div {
     color: #000000 !important;
     -webkit-text-fill-color: #000000 !important;
 }
+</style>
+""", unsafe_allow_html=True)
 # Заголовок
 st.title("⭐ WHO AM I?")
 st.subheader("Угадай знаменитость по подсказкам!")
